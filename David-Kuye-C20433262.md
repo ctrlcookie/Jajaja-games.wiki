@@ -1,0 +1,2 @@
+I coded in the title screen and the terrain scene.
+I also wrote and recorded the background music. I am extremely happy with all of the parts that I put into the game, as each posed significant challenges that overcoming makes them each very pleasing to watch. 
